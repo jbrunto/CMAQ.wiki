@@ -69,6 +69,12 @@ ISAM
 
 ![Murphy_ISAM_VII](https://github.com/user-attachments/assets/d6b9881a-d0bd-4cdf-9e08-260473a16edf)
 
+CB6
+
+![Hutzell_CB6_I](https://github.com/user-attachments/assets/8d44a904-535d-41db-b599-47d61aca91a0)
+
+![Hutzell_CB6_II](https://github.com/user-attachments/assets/b949ec25-a962-4218-bb32-588acfc1f806)
+
 
 
 
