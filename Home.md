@@ -51,5 +51,25 @@ RELEASE NOTES 6.0
 
 ![Sarwar_Photo_II](https://github.com/user-attachments/assets/b772f084-370f-46f2-b04d-715e16cf0fbb)
 
+ISAM
+
+![Napelenok_ISAM_I](https://github.com/user-attachments/assets/3b6b9c5a-766e-4981-b087-1f00759b9d15)
+
+![Murphy_ISAM_I](https://github.com/user-attachments/assets/567b99b0-8174-4130-90f3-2db459308c3a)
+
+![Murphy_ISAM_II](https://github.com/user-attachments/assets/213051d9-b8bb-42b1-900c-aeeb5efa9fe2)
+
+![Murphy_ISAM_III](https://github.com/user-attachments/assets/1fad9296-c28b-4fcb-90af-eca2ad9b9b00)
+
+![Murphy_ISAM_IV](https://github.com/user-attachments/assets/b7981275-4be4-47df-b8ab-4cf44365a4a8)
+
+![Murphy_ISAM_V](https://github.com/user-attachments/assets/79e6655c-9dec-4c74-a97f-646206634489)
+
+![Murphy_ISAM_VI](https://github.com/user-attachments/assets/d0816e82-f10a-4952-9a7d-712fe4474cd7)
+
+![Murphy_ISAM_VII](https://github.com/user-attachments/assets/d6b9881a-d0bd-4cdf-9e08-260473a16edf)
+
+
+
 
 
